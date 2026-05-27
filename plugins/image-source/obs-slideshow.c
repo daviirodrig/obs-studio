@@ -236,8 +236,8 @@ bool valid_extension(const char *ext)
 {
 	if (!ext)
 		return false;
-	return astrcmpi(ext, ".bmp") == 0 || astrcmpi(ext, ".tga") == 0 || astrcmpi(ext, ".png") == 0 ||
-	       astrcmpi(ext, ".jpeg") == 0 || astrcmpi(ext, ".jpg") == 0 ||
+	return astrcmpi(ext, ".avif") == 0 || astrcmpi(ext, ".bmp") == 0 || astrcmpi(ext, ".tga") == 0 ||
+	       astrcmpi(ext, ".png") == 0 || astrcmpi(ext, ".jpeg") == 0 || astrcmpi(ext, ".jpg") == 0 ||
 #ifdef _WIN32
 	       astrcmpi(ext, ".jxr") == 0 ||
 #endif
@@ -850,7 +850,7 @@ static void ss_defaults(obs_data_t *settings)
 	obs_data_set_default_bool(settings, S_LOOP, true);
 }
 
-static const char *file_filter = "Image files (*.bmp *.tga *.png *.jpeg *.jpg"
+static const char *file_filter = "Image files (*.avif *.bmp *.tga *.png *.jpeg *.jpg"
 #ifdef _WIN32
 				 " *.jxr"
 #endif

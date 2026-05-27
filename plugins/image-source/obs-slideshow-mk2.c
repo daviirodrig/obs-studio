@@ -961,7 +961,7 @@ static void ss_defaults(obs_data_t *settings)
 	obs_data_set_default_string(settings, S_PLAYBACK_MODE, S_PLAYBACK_LOOP);
 }
 
-static const char *file_filter = "Image files (*.bmp *.tga *.png *.jpeg *.jpg"
+static const char *file_filter = "Image files (*.avif *.bmp *.tga *.png *.jpeg *.jpg"
 #ifdef _WIN32
 				 " *.jxr"
 #endif

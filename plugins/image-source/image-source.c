@@ -284,10 +284,11 @@ static void image_source_tick(void *data, float seconds)
 
 static const char *image_filter =
 #ifdef _WIN32
-	"All formats (*.bmp *.tga *.png *.jpeg *.jpg *.jxr *.gif *.psd *.webp);;"
+	"All formats (*.avif *.bmp *.tga *.png *.jpeg *.jpg *.jxr *.gif *.psd *.webp);;"
 #else
-	"All formats (*.bmp *.tga *.png *.jpeg *.jpg *.gif *.psd *.webp);;"
+	"All formats (*.avif *.bmp *.tga *.png *.jpeg *.jpg *.gif *.psd *.webp);;"
 #endif
+	"AVIF Files (*.avif);;"
 	"BMP Files (*.bmp);;"
 	"Targa Files (*.tga);;"
 	"PNG Files (*.png);;"

@@ -32,11 +32,11 @@ using namespace std;
 
 static const char *textExtensions[] = {"txt", "log", nullptr};
 
-static const char *imageExtensions[] = {"bmp", "gif", "jpeg", "jpg",
+static const char *imageExtensions[] = {"avif", "bmp", "gif",  "jpeg", "jpg",
 #ifdef _WIN32
 					"jxr",
 #endif
-					"png", "tga", "webp", nullptr};
+					"png",  "tga", "webp", nullptr};
 
 static const char *htmlExtensions[] = {"htm", "html", nullptr};
 
